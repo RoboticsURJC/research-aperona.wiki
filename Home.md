@@ -1,4 +1,4 @@
-![Imagen título](https://www.salleurl.edu/sites/default/files/styles/capsalera_node/public/content/nodes/View%20Page/image/4844/7555/robotica.jpg)
+![Imagen título](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Home/portada.jpg)
 ___
 
 # ¿Quién soy?
