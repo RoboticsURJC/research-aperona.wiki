@@ -2,3 +2,23 @@ Etapa de iniciación a la investigación
 
 ## Julio 2022
 
+Tras comenzar mi etapa de "iniciación" al mundo de la investigación con la charla de mi mentor **Julio Vega**, empiezo a formarme y obtener los conocimientos básicos en las áreas de diseño con **FreeCAD**, sistemas operativos robóticos con **ROS2** y FPGAs.
+
+Asimismo, comienzo a relatar esta wiki y a publicar mis avances en estos conocimientos en los repositorios pertinentes.
+
+### - Diseño con FreeCAD
+
+En cuanto a la herramienta de FreeCAD, utilizo los [tutoriales](https://www.youtube.com/watch?v=2_DbFzFV9D4&list=PLmnz0JqIMEzWQV-3ce9tVB_LFH9a91YHf) del profesor **Juan González Gómez**.
+
+De esta forma, he subido mi progreso en estos tutoriales en el [repositorio pertinente](https://github.com/RoboticsURJC/research-aperona/tree/main/herramientas/FreeCAD).
+
+**Observaciones**: Durante este acercamiento al campo del diseño, la herramienta FreeCAD me ha sido muy fácil de manejar debido a su gran intuitividad y sus buenas interfaces. No obstante, si bien el diseño y la edición de partes me ha sido muy llevadera, me he atascado en el tema de bocetos y planos a causa de mi pésima visión espacial.
+
+### - Sistemas operativos robóticos con ROS2
+
+He iniciado mi aproximación al **software robótico** famirializándome con **ROS2** (Distribución foxy). Para esto sigo los siguientes [tutoriales](https://www.youtube.com/watch?v=bFDfvKctvV8&list=PLRE44FoOoKf7NzWwxt3W2taZ7BiWyfhCp).
+
+Asimismo, subo mis progresos en el siguiente [repositorio](https://github.com/RoboticsURJC/research-aperona/tree/main/herramientas/ROS).
+
+**Observaciones**: Si bien considero que he hice bien la instalación de ROS2, garantizado por la prueba de **publisher/subscriber**. Ahora el sistema no reconoce ningún comando de ros2 que le introduzca ni por el terminal ni por el terminator. Considero que pueda ser debido a actualizar la distribución de linux a Ubuntu 20.04.5 aunque no estoy del todo seguro. 
+
