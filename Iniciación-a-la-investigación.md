@@ -27,7 +27,9 @@ Asimismo, subo mis progresos en el siguiente [repositorio](https://github.com/Ro
 
 ### - FPGAs
 
+He comenzado mi familiarización con las **FPGAs** siguiendo el [Tutorial de Electrónica Digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki) del profesor **Juan González Gómez**
 
+**Observaciones**: (TODO)
 
 
 ### - Bibliografía
