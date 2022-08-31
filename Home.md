@@ -16,7 +16,7 @@ Voy a registrar mi **progreso** en el ámbito de la investigación a medida que 
 
 # Contenidos
 
-## Meses de iniciación en la investigación
+## (Meses de iniciación en la investigación)[https://github.com/RoboticsURJC/research-aperona/wiki/Iniciaci%C3%B3n-a-la-investigaci%C3%B3n]
 - Julio 2022
 
 
