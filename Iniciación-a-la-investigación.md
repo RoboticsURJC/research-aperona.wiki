@@ -2,7 +2,7 @@ Etapa de iniciación a la investigación
 
 ## Julio 2022
 
-Tras comenzar mi etapa de "iniciación" al mundo de la investigación con la charla de mi mentor **Julio Vega**, empiezo a formarme y obtener los conocimientos básicos en las áreas de diseño con **FreeCAD**, sistemas operativos robóticos con **ROS2** y FPGAs.
+Tras comenzar mi etapa de "iniciación" al mundo de la investigación con la charla de mi mentor **Julio Vega**, empiezo a formarme y obtener los conocimientos básicos en las áreas de diseño con **FreeCAD**, sistemas operativos robóticos con **ROS2** y **FPGAs**.
 
 Asimismo, comienzo a relatar esta wiki y a publicar mis avances en estos conocimientos en los repositorios pertinentes.
 
@@ -21,4 +21,6 @@ He iniciado mi aproximación al **software robótico** famirializándome con **R
 Asimismo, subo mis progresos en el siguiente [repositorio](https://github.com/RoboticsURJC/research-aperona/tree/main/herramientas/ROS).
 
 **Observaciones**: Si bien considero que he hice bien la instalación de ROS2, garantizado por la prueba de **publisher/subscriber**. Ahora el sistema no reconoce ningún comando de ros2 que le introduzca ni por el terminal ni por el terminator. Considero que pueda ser debido a actualizar la distribución de linux a Ubuntu 20.04.5 aunque no estoy del todo seguro. 
+
+![Imagen muestra error ros2](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Iniciacion/ros2error.png)
 
