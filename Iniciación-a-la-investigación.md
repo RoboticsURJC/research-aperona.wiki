@@ -1,3 +1,5 @@
+![Portada iniciación](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Iniciacion/portadaIniciacion.png)
+
 Etapa de iniciación a la investigación
 
 ## Julio 2022
