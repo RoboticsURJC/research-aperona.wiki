@@ -22,9 +22,14 @@ He iniciado mi aproximación al **software robótico** famirializándome con **R
 
 Asimismo, subo mis progresos en el siguiente [repositorio](https://github.com/RoboticsURJC/research-aperona/tree/main/herramientas/ROS).
 
-**Observaciones**: Si bien considero que he hice bien la instalación de ROS2, garantizado por la prueba de **publisher/subscriber**. Ahora el sistema no reconoce ningún comando de ros2 que le introduzca ni por el terminal ni por el terminator. Considero que pueda ser debido a actualizar la distribución de linux a Ubuntu 20.04.5 aunque no estoy del todo seguro. 
+**Observaciones**: Si bien considero que he hice bien la instalación de ROS2, garantizado por una prueba de **talker/listener**. Ahora el sistema no reconoce ningún comando de ros2 que le introduzca ni por el terminal ni por el terminator. Considero que pueda ser debido a actualizar la distribución de linux a Ubuntu 20.04.5 aunque no estoy del todo seguro. 
+
 
 ![Imagen muestra error ros2](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Iniciacion/ros2error.png)
+
+**Observaciones - EDIT 1**: Para que se puedan utilizar los comandos de ros2, necesito "activar" en entorno de ros2, ejecutando el script __source /opt/ros/foxy/setup.bash__
+
+![Imagen solucion error ros2](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Iniciacion/solucionObservacionros2.png)
 
 
 ### - FPGAs
