@@ -24,3 +24,15 @@ Asimismo, subo mis progresos en el siguiente [repositorio](https://github.com/Ro
 
 ![Imagen muestra error ros2](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Iniciacion/ros2error.png)
 
+
+### - FPGAs
+
+
+
+
+### - Bibliografía
+
+Así como me recomendó mi mentor, estoy leyendo el libro [Desarrollo de videojuegos, un enfoque práctico](https://github.com/RoboticsURJC/research-aperona/blob/main/bibliografia/Verano%202022/Desarrollo%20de%20videojuegos-C%20%20yPatrones.pdf)
+
+**Observaciones**: Aunque el libro esté recomendado para personas con conocimientos sobre C y C++, me parece un libro muy entretenido y didáctico el cual profundiza en un tema que me resulta fascinante, el desarrollo de videojuegos.
+
