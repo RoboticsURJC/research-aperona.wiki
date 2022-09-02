@@ -24,3 +24,9 @@ source ~/.bashrc #-- refrescamos el terminal, tambien nos serviria con cerrar el
 ```
 
 ## **- 2 Septiembre**
+
+#### **-> FPGAs**
+
+Hoy he completado los **temas 6, 7 y 8** del [Tutorial de Electrónica Digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+
+En estos temas he rememorado los conceptos de **puertas lógicas** así como el **bombeo de bits** en **Icestudio**. Además de poner en práctica estos conceptos en una protoboard.
