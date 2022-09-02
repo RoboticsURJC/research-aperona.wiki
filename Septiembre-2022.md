@@ -22,3 +22,5 @@ Esto consiste en meter el comando de configuración del entorno de trabajo de RO
 echo "source /opt/ros/foxy/setup.bash" >> ~/.bashrc  #-- Cargamos el comando de setup en el fichero .bashrc
 source ~/.bashrc #-- refrescamos el terminal, tambien nos serviria con cerrar el terminal y abrir uno nuevo
 ```
+
+## **- 2 Septiembre**
