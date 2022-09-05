@@ -90,3 +90,47 @@ Respuesta con python:
 ```
 Hi from my_package.
 ```
+
+## **- 5 Septiembre**
+
+#### **-> FPGAs**
+
+Hoy he completado los **temas 9, 10 y 11** del [Tutorial de Electrónica Digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki), donde he adquirido conocimientos tanto de **pulsadores y entradas** hardware en FPGAs como de **salidas o servos**. Logrando controlar estos últimos mediante sus controladores PWM **(Modulación por ancho de pulso)** y gracias a estos pulsadores.
+
+![Circuito tema 9](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/FPGAsTema9circuito.png)
+
+![Circuito tema 10](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/FPGAsTema10circuito.png)
+
+Asimismo, también he recordado el concepto de **puerta lógica AND** y su uso para **habilitar circuitos**
+
+![Circuito tema 11](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/FPGAsTema11circuito.png)
+
+
+#### **-> ROS2**
+
+Hoy he completado el **video 4** del [tutorial](https://www.youtube.com/playlist?list=PLRE44FoOoKf7NzWwxt3W2taZ7BiWyfhCp) donde he aprendido los conceptos básicos sobre los **paquetes ejecutables** y los **nodos** practicando con el paquete **turtlesim** en el cual, utilizando los ejecutables **turtlesim_node** y **turtle_teleop_key** podremos, como el nombre del ejecutable indica, teleoperar el movimiento de una tortuga. 
+
+Asimismo, si lanzamos el ejecutable **draw_square** esta tortuga dibujará de manera autónoma un cuadrado en la pantalla.
+
+![Comandos terminator](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/ROS2Tema4terminator.png)
+
+![Tortuga cuadrado](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/ROS2Tema4cuadrado.png)
+
+Para realizar esto, utilizamos los siguientes comandos:
+
+**Para mostrar la tortuga en pantalla:**
+```bash
+ros2 run turtlesim turtlesim_node
+```
+
+**Ahora en otro terminal, para controlarla con el teclado:**
+```bash
+ros2 run turtlesim turtle_teleop_key
+```
+
+**Ahora en otro terminal, si queremos que dibuje un cuadrado:**
+```bash
+ros2 run turtlesim draw_square
+```
+
+
