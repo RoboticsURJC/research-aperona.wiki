@@ -1,3 +1,5 @@
+![Banner Septiembre 2022](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/bannerSept.jpg)
+
 ## **- 1 Septiembre**
 
 #### **-> FPGAs**
@@ -132,5 +134,78 @@ ros2 run turtlesim turtle_teleop_key
 ```bash
 ros2 run turtlesim draw_square
 ```
+
+
+## **- 15 Septiembre**
+
+
+#### **-> FPGAs (Raspberry Pi 4)**
+
+Gracias a mi mentor, obtengo un kit de desarrollo de **Raspberry Pi 4**, adentrándome un poco más en este "mundillo".
+
+Asimismo, como primer paso para empezar a desarrollar en la Raspberry Pi, necesitaré instalar el sistema operativo **RaspberryOS**, el cual se puede obtener en [este link](https://www.raspberrypi.com/software/)
+
+Una vez descargada la imagen del sistema operativo, necesitaremos instalarla en la **MicroSD** de la Raspberry Pi mediante el **Raspberry Pi Imager**
+
+![Instalando la imagen en la MicroSD](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/instalando%20sistema%20operativo%20en%20rasp.png)
+
+Una vez instalada correctamente, nos saldrá el siguiente mensaje:
+
+![Instalación realizada](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/raspberrypiossuccess.png)
+
+
+## **- 17 Septiembre**
+
+#### **-> Montar mi propio equipo | Paso 1: Desmontar un equipo obsoleto**
+
+En una de las primeras reuniones con mi mentor, establecimos como uno de mis primeros objetivos el de **montar mi propio equipo** en el cual trabajaré durante este año. 
+
+Asimismo, si quiero montar un ordenador por mi propia cuenta, necesitaré familiarizarme con los componentes de este y su forma de montaje. Por lo tanto, he procedido a desmontar uno de mis antiguos equipos el cual estaba obsoleto.
+
+![PC montado](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/Desmontar%20PC/pcMontado.jpeg)
+
+Como se puede observar en la imagen anterior, una vez abierta la tapa del PC, procedo a desmontarlo pieza a pieza:
+
+- Retiro la **unidad de lectura de discos y CDs**
+
+![Unidad de CD](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/Desmontar%20PC/UnidadDisco.jpeg)
+
+- Retiro la **tarjeta de memoria RAM**
+
+![Memoria RAM](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/Desmontar%20PC/RAM.jpeg)
+
+- Retiro el **disco duro**
+
+![Disco duro](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/Desmontar%20PC/discoDuro.jpeg)
+
+- Retiro la **tarjeta gráfica**
+
+![Tarjeta gráfica](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/Desmontar%20PC/discoDuro.jpeg)
+
+- Retiro la **tarjeta de red**
+
+![Tarjeta de red](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/Desmontar%20PC/tarjeta%20red.jpeg)
+
+- Retiro los **ventiladores**
+
+![Ventilador 1](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/Desmontar%20PC/ventilador.jpeg)
+
+![Ventilador 2](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/Desmontar%20PC/ventilador2.jpeg)
+
+- Retiro la **placa base**
+
+![Placa base](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/Desmontar%20PC/placabase.jpeg)
+
+Finalmente, podemos observar el equipo totalmente desmontado:
+
+![PC desmontado](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/Desmontar%20PC/pcdesmontado.jpeg)
+
+
+
+
+
+
+
+
 
 
