@@ -200,12 +200,3 @@ Finalmente, podemos observar el equipo totalmente desmontado:
 
 ![PC desmontado](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Septiembre%202022/Desmontar%20PC/pcdesmontado.jpeg)
 
-
-
-
-
-
-
-
-
-
