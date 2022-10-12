@@ -33,3 +33,32 @@ char** insertionSort(char *palabras[], int index){
 Algoritmo de Insertion Sort en C
 
 **- linkedlist:** Programa que implementa una lista enlazada en cabeceras con todas las funciones pertinentes
+
+
+
+## **- 6 Octubre**
+
+#### **-> Proyecto: Identificador de caras usando PiCamera y PiCamera Noir**
+
+Comienzo mi primer proyecto personal, el cual consistirá en crear un algoritmo de Inteligencia Artificial en Python capaz de identificar caras de una imagen, ya sea adjuntada o captada en directo. Asimismo, para esta segunda opción, usaré la PiCamera y PiCamera Noir, realizando un trabajo de investigación sobre sus prestaciones con estos algoritmos. 
+
+El proyecto se dividirá en las **siguientes etapas**:
+
+**- Etapa 1:** Documentación e investigación sobre la PiCamera y PiCamera Noir (__Tiempo estimado__: 2 días)
+
+**- Etapa 2:** Desarrollo del algoritmo usando **Machine Learning** (__Tiempo estimado__: 1 - 2 semanas)
+
+**- Etapa 3:** Implementación del algoritmo de ML en las PiCamera y PiCamera Noir y pruebas (__Tiempo estimado__: 2 días)
+
+**- Etapa 4:** Desarrollo del algoritmo usando **Deep Learning** (__Tiempo estimado__: 1 - 2 semanas)
+
+**- Etapa 5:** Implementación del algoritmo de DL en las PiCamera y PiCamera Noir y pruebas (__Tiempo estimado__: 2 días)
+
+**- Etapa 6:** Recopilación de resultados y elaboración de conclusiones (__Tiempo estimado__: 2 días)
+
+
+## **- 7 Octubre**
+
+#### **-> Proyecto: Identificador de caras usando PiCamera y PiCamera Noir**
+
+##### **- Etapa 1:** Documentación e investigación sobre la PiCamera y PiCamera Noir
