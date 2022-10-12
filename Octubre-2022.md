@@ -120,6 +120,25 @@ camera.capture('test.jpg', resize=(320, 240)) #-- Captura imagenes y las cambia 
 ```
 
 
+## **- 11 Octubre**
+
+#### **-> Aprendiendo a programar en C**
+
+He continuado con mi aprendizaje en el lenguaje de programación de C, practicando y familiarizándome con los procesos.
+De esta forma he realizado algunos programas de prueba y ejercicios de mi asignatura de Sistemas Operativos para practicar.
+
+Estos programas los adjunto [aqui](https://github.com/RoboticsURJC/research-aperona/tree/main/aprendiendo%20C/procesos) 
+
+**- execl y execv:** Familiarización con las llamadas al sistema exec
+
+**- fork0 y fork1:** Familiarización con fork
+
+**- wait:** Familiarización con esperas entre procesos padres e hijos
+
+**- ej1:** Ejercicio para practicar con el fork y los PID
+
+**- ej2_shell:** Programa minishell que ejecuta los comandos que se le pasen como argumentos __(Aún por terminar)__
+
 
 
 
