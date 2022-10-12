@@ -89,9 +89,37 @@ De esta forma, instalaremos el software necesario para trabajar con PiCamera en 
 
 ## **- 10 Octubre**
 
-##### **- Etapa 1 - Parte 2:** Introducción a PiCamera
+##### **- Etapa 1 - Parte 2:** Conexión de PiCamera a Raspberry Pi
 
 En cuanto a la conexión de la PiCamera a la Raspberry Pi, necesitaremos conectarla a su puerto de la forma siguiente:
+
+![conexion PiCamera](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Octubre%202022/conexion_piCamera.jpg)
+
+**TODO: Poner foto de conexion mia**
+
+
+##### **- Etapa 1 - Parte 3:** Funciones de PiCamera en código
+
+Si queremos utilizar la PiCamera, deberemos importarla en nuestro código de la siguiente forma:
+
+```python3
+from picamera import PiCamera
+```
+
+Asimismo, una vez importado, podremos crearnos una instancia de tipo PiCamera y realizar diversas funciones con esta:
+
+```python3
+camera = PiCamera()
+camera.resolution = (1024, 768)  #-- Podemos modificar la resolución de la PiCamera
+
+camera.start_preview() #-- Para preparar la PiCamera
+
+camera.capture('test.jpg') #-- Captura una imagen
+
+camera.capture('test.jpg', resize=(320, 240)) #-- Captura imagenes y las cambia la resolución
+```
+
+
 
 
 
