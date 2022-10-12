@@ -62,3 +62,44 @@ El proyecto se dividirá en las **siguientes etapas**:
 #### **-> Proyecto: Identificador de caras usando PiCamera y PiCamera Noir**
 
 ##### **- Etapa 1:** Documentación e investigación sobre la PiCamera y PiCamera Noir
+
+Comienzo la primera etapa obteniendo documentación sobre la PiCamera. Después de consultar numerosas páginas web, voy a utilizar la documentación de [picamera.readthedocs.io](https://picamera.readthedocs.io/en/release-1.13/) 
+
+##### **- Etapa 1 - Parte 1:** Instalación de PiCamera
+
+Comienzo la preparación del proyecto con la instalación del software necesario para trabajar con PiCamera. 
+
+Al trabajar desde la Raspberry Pi, como estamos usando la distro de Raspbian, es muy probable que ya tengamos instalado el software necesario para utilizar la PiCamera, podremos comprobarlo con el siguiente comando:
+
+```bash
+python3 -c "import picamera"
+```
+
+En el caso de que todo salga bien y no nos muestre error alguno, podremos empezar a trabajar con nuestra PiCamera.
+
+Por el contrario, si no lo tenemos instalado, deberemos introducir lo siguiente en nuestro terminal:
+
+```bash
+sudo apt-get update
+sudo apt-get install python3-picamera
+```
+
+De esta forma, instalaremos el software necesario para trabajar con PiCamera en python3
+
+
+## **- 10 Octubre**
+
+##### **- Etapa 1 - Parte 2:** Introducción a PiCamera
+
+En cuanto a la conexión de la PiCamera a la Raspberry Pi, necesitaremos conectarla a su puerto de la forma siguiente:
+
+
+
+
+
+
+
+
+
+ 
+
