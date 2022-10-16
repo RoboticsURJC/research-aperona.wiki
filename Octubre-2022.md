@@ -184,6 +184,30 @@ main(int argc, char *argv[]){
 ```
 
 
+## **- 13 Octubre**
+
+#### **-> Aprendiendo Scripts**
+
+He comenzado a aprender los conceptos básicos sobre Shell Scripting, comenzando por el uso de un script y la creación de un alias.
+
+En cuanto a uso de un Script, nos bastará con ejecutarlo con los parámetros pertinentes para que funcione. Es decir, si el script que vamos a utilizar necesita dos parámetros, deberemos ejecutarlo de la siguiente forma:
+
+```bash
+./myscript param1 param2
+```
+
+Asimismo, si queremos que este script tenga un alias para mayor comodidad a la hora de utilizarlo, deberemos guardar su alias y tanto su dirección como el formato de empleo en el fichero .bashrc.
+
+Un ejemplo de ello utilizando el Script de mi asignatura de Sistemas Operativos indent.sh:
+
+```
+# Mis alias
+
+alias my_indent='./home/aperona/scripts/indent.sh ' $1
+```
+
+De esta manera, cada vez que queramos emplear el Script anterior, sólamente necesitaremos llamar a su alias con el formato pertinente.
+
 
 
 
