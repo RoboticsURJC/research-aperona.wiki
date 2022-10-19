@@ -275,6 +275,26 @@ main(int argc, char *argv[]){
 }
 ```
 
+## **- 19 Octubre**
+
+#### **-> Nueva instalación de ubuntu 20.04.5 LTS y configuración**
+
+Debido a fallos con mi anterior versión de Ubuntu, realizo de nuevo una instalación de Linux en mi PC con doble arranque (Mitad Windows, mitad Linux)
+
+##### **Paso 1:** Instalar la imagen de Ubuntu 20.04.5 LTS en un Pen-Drive
+
+ Necesitaremos descargar la imagen de la versión de Ubuntu de escritorio que queramos tener en nuestro PC, en mi caso, he escogido Ubuntu 20.04.5 LTS
+
+ Lo descargamos de [https://releases.ubuntu.com/focal/](https://releases.ubuntu.com/focal/)
+
+ ![Descarga de ubuntu](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Octubre%202022/descargar_ubuntu.png)
+
+ Una vez descargado, meteremos la imagen en un Pen-Drive con capacidad. El que he utilizado tiene 16 GB
+
+
+
+
+
 
 
 
