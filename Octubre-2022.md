@@ -292,6 +292,11 @@ Debido a fallos con mi anterior versión de Ubuntu, realizo de nuevo una instala
  Una vez descargado, meteremos la imagen en un Pen-Drive con capacidad. El que he utilizado tiene 16 GB
 
 
+##### **Paso 2:** Reiniciamos el equipo con el Pen-Drive conectado
+
+Una vez tengamos nuestra imagen en el Pen-Drive que hayamos escogido, reiniciamos con el Pen-Drive introducido 
+
+
 
 
 
