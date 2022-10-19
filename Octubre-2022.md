@@ -297,7 +297,29 @@ Debido a fallos con mi anterior versión de Ubuntu, realizo de nuevo una instala
 Una vez tengamos nuestra imagen en el Pen-Drive que hayamos escogido, reiniciamos con el Pen-Drive introducido 
 
 
+#### **-> Proyecto: Identificador de caras usando PiCamera y PiCamera Noir**
 
+**- Etapa 2:** Desarrollo del algoritmo usando **Machine Learning**
+
+**Paso 1:** Instalación de herramientas requeridas
+
+Para esta parte del proyecto, necesitaremos de las herramientas **jupyter notebook** para la creación de los diversos bloques de código y asimismo, para el algoritmo en Python, necesitaremos la librería **opencv**
+
+Ambas herramientas las podremos instalar desde el terminal con los correspondientes comandos:
+
+```bash
+sudo apt install jupyter-notebook
+```
+
+```bash
+sudo apt install libopencv-dev python3-opencv
+```
+
+Además, más tarde necesitaremos la librería **Tensorflow**, por lo que la vamos a ir instalando, esta vez utilizaremos pip
+
+```bash
+pip install --upgrade tensorflow
+```
 
 
 
