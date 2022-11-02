@@ -322,6 +322,54 @@ pip install --upgrade tensorflow
 ```
 
 
+## **- 26 Octubre**
+
+#### **-> Proyecto: Identificador de caras usando PiCamera y PiCamera Noir**
+
+**- Etapa 4:** Desarrollo del algoritmo usando **Deep Learning** 
+
+Realizo el algoritmo de Deep Learning para reconocimiento de caras. 
+
+Este algoritmo va a estar basado en **MTCNN** (Multi-Task Cascaded Convolutional Networks), por lo que crearemos un modelo detector MTCNN tal que:
+
+```python
+mtcnn = MTCNN(
+            select_largest = True,
+            min_face_size  = 20,
+            thresholds     = [0.6, 0.7, 0.7],
+            post_process   = False,
+            image_size     = 160,
+            device         = device
+        )
+```
+
+siendo device = 'cpu'
+
+De esta forma calcularemos las propiedades: boxes, probs, landmarks usando la función 'detect' del objeto mtcnn creado. Esto lo emplearemos para recuadrar las caras detectadas.
+
+Asimismo, usando las boxes y las landmarks, logramos encontrar las caras detectadas y las recuadramos en un rectángulo.
+
+
+**- Etapa bonus:** Desarrollo del algoritmo usando **Deep Learning** para imágenes tomadas en Web Cams
+
+Para testear este algoritmo, emplearemos una web cam para tomar las imágenes a tratar.
+
+Esto se traducirá en nuestro algoritmo de la siguiente manera:
+
+```python
+cap = cv2.VideoCapture(0)
+
+leido, frame = cap.read()
+
+if leido == True:
+    #--cv2.imwrite("foto.png", frame)
+    print("Foto tomada correctamente")
+else:
+    print("Error al acceder a la cámara")
+```
+
+En el código anterior, podemos ver como creamos un objeto para la captura de la cámara y comprobamos que se ha leído bien el frame tomado por esta.
+
 
 
 
