@@ -102,3 +102,22 @@ Por último, probamos que ros2 funciona correctamente con un test de **talker & 
 Vemos que ros2 se ha instalado correctamente
 
 
+#### **-> ROS2: Nodos - Primer contacto**
+
+Comienzo a aprender sobre los nodos y sus sistemas en ROS2.
+
+Empezando por la creación de dos demo_nodes talker y listener escritos en C++ (.cpp)
+
+![demo_nodes_talker_listener](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/demo_nodes_talker_listener.png)
+
+Asimismo, comprobamos su **rqt_graph** con el siguiente comando
+
+```bash
+rqt_graph
+```
+
+![rqt_graph demo_nodes](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/rqt_graph_demo_nodes.png)
+
+Viendo en este grafo que el nodo Talker y el nodo Listener están conectados y "chateando"
+
+
