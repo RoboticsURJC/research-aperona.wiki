@@ -48,5 +48,57 @@ sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o
 
 Ahora si nos vamos al almacén de claves de ubuntu y hacemos un ls, deberíamos tener la clave gpg de ros
 
+![claves de ros](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/clavegpgros.png)
+
+Asimismo, añadimos el repositorio a nuestra source list
+
+```bash
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(source /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
+```
+
+Antes de instalar finalmente ros2, deberemos actualizar apt
+
+```bash
+sudo apt update
+sudo apt upgrade
+```
+
+Finalmente, instalaremos **ros2 humble**
+
+```bash
+sudo apt install ros-humble-desktop
+``` 
+
+Por último, deberemos configurar nuestro entorno cargando el siguiente script
+
+```bash
+source /opt/ros/humble/setup.bash
+```
+
+Si queremos que nos cargue el script automáticamente cada vez de iniciamos el equipo, deberemos introducir los siguientes comandos
+
+```bash
+echo "/opt/ros/humble/setup.bash" >> ~/.bashrc  #-- Cargamos el comando de setup en el fichero .bashrc
+source ~/.bashrc #-- refrescamos el terminal, tambien nos serviria con cerrar el terminal y abrir uno nuevo
+```
+
+No obstante, yo generaré un alias en ./bashrc para que cada vez que lo introduzca en la linea de comandos, se active el entorno
+
+Deberemos modificar el fichero ./bashrc y añadir el siguiente comando:
+
+```
+alias ros2_activate='source /opt/ros/humble/setup.bash'
+```
+
+De esta forma, cada vez que quiera activar el entorno ros2, deberé introducir en la shell el comando "ros2_activate"
+
+![ros2_activate](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/ros2_activate.png)
+
+
+Por último, probamos que ros2 funciona correctamente con un test de **talker & listener**
+
+![talkerlistener](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/talkerlistener.png)
+
+Vemos que ros2 se ha instalado correctamente
 
 
