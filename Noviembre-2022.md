@@ -153,4 +153,50 @@ Posteriormente, observamos su rqt_graph
 Si vemos su rqt_graph, vemos que hay dos nodos /turtlesim y /teleop_turtle conectados, enviándose información sobre la velocidad, el status y la rotación de la tortuga.
 
 
+### **-> ROS2: Workspaces - Primer contacto**
+
+Para comenzar con los Workspaces de ROS2, necesitaremos python3-colcon, por lo que lo instalamos con el comando
+
+```bash
+sudo apt install python3-colcon-common-extensions
+```
+
+Una vez instalado, iremos a la carpeta **/usr/share/colcon_argcomplete/hook**
+
+```bash
+cd /usr/share/colcon_argcomplete/hook
+``
+
+Vemos que tenemos un Script **colcon-argcomplete.bash**, este Script lo podemos arrancar automáticamente añadiéndolo en nuestro ./bashrc, no obstante, como ya hice con ros2, crearé un alias para activarlo.
+
+```bash
+alias colcon_activate='source /usr/share/colcon_argcomplete/hook/colcon-argcomplete.bash'
+```
+
+De esta forma cada vez que quiera usar colcon, deberé activarlo con el comando 
+
+```bash
+colcon_activate
+```
+
+Para probar que funciona creando un Workspace.
+
+Para ello, creo una nueva carpeta a la cual llamaré **ros2_ws** (Se puede poner el nombre que se desee)
+
+Posteriormente, introduzco los siguientes comandos
+
+![comandos ws](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/colcon_create_ws.png)
+
+Como se puede ver, hay otro Script llamado **setup.bash**, por lo que deberemos ejecutarlo con el siguiente comando:
+
+```bash
+source ~/ros2_ws/install/setup.bash
+```
+
+(**NOTA:** Más tarde intentaré crearme un alias para hacer el setup en cualquier workspace en cualquier path del equipo)
+
+Finalmente, habremos creado nuestro **Workspace** de ROS2 :smile: 
+
+
+
 
