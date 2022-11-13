@@ -198,5 +198,35 @@ source ~/ros2_ws/install/setup.bash
 Finalmente, habremos creado nuestro **Workspace** de ROS2 :smile: 
 
 
+### **-> ROS2: Creación de mi primer paquete**
+
+Para crear nuestro paquete, deberemos dirigirnos al workspace que hemos creado antes **ros2_ws** y a su directorio **src**
+
+Una vez allí, introduciremos el siguiente comando para crear nuestro paquete
+
+```bash
+ros2 pkg create my_robot_controller --build-type ament_python --dependencies rclpy
+```
+
+Asimismo, si abrimos nuestro directorio source (Yo lo hago con **Visual Studio Code**), podremos observar un fichero xml del paquete
+
+![fichero xml](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/properties_pkg.png)
+
+Asimismo, deberemos crear un paquete en nuestro workspace ros2_ws con
+
+```bash
+colcon build
+```
+
+**NOTA:** Si no funciona colcon build, deberemos comprobar la lista de pip3 y mirar la versión de setuptools, si esta es mayor que 58.2.0, deberemos downgradearla con el comando:
+
+```bash
+pip3 install setuptools==58.2.0
+```
+
+![ejemplo setuptools](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/setuptools.png)
+
+Una vez hecho todo esto, ya seremos capaces de crear nuestros nodos de ROS2 en nuestro nuevo paquete creado
+
 
 
