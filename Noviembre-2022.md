@@ -14,7 +14,7 @@ Analizo los ficheros [_artifact_generation.py](https://github.com/ros2/sros2/blo
 
 ## **- 13 Noviembre**
 
-#### **-> ROS2: Instalación**
+### **-> ROS2: Instalación**
 
 Instalo el Sistema Operativo para robots ROS2 con distribución **ROS2 humble** ([link instalación](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html))
 
@@ -102,7 +102,7 @@ Por último, probamos que ros2 funciona correctamente con un test de **talker & 
 Vemos que ros2 se ha instalado correctamente
 
 
-#### **-> ROS2: Nodos - Primer contacto**
+### **-> ROS2: Nodos - Primer contacto**
 
 Comienzo a aprender sobre los nodos y sus sistemas en ROS2.
 
