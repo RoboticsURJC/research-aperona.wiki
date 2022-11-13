@@ -121,3 +121,36 @@ rqt_graph
 Viendo en este grafo que el nodo Talker y el nodo Listener están conectados y "chateando"
 
 
+Tras esta prueba, intento recrear el procedimiento usando esta vez el nodo **turtlesim**
+
+```bash
+ros2 run turtlesim turtlesim_node
+```
+
+Generándose la imagen de una tortuga
+
+![turtlesim_Img](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/turtlesim_node_1.png)
+
+Si miramos su rqt_graph tendremos que solo hay un nodo "/turtlesim"
+
+![rqt_graph_turtlesim_1](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/rqt_graph_turtlesim_1.png)
+
+Asimismo, podemos activar otro nodo para teleoperar la tortuga
+
+```bash
+ros2 run turtlesim turtle_teleop_key 
+```
+![turtlesim_teleopkey](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/turtlesim_node_teleopkey.png)
+
+De esta forma, podremos teleoperar a la tortuga mediante el teclado
+
+![turtlesim_moving](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/turtlesim_node_moving.png)
+
+Posteriormente, observamos su rqt_graph
+
+![rqt_graph_turtlesim_teleopkey](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/rqt_graph_turtlesim_node_teleopkey.png)
+
+Si vemos su rqt_graph, vemos que hay dos nodos /turtlesim y /teleop_turtle conectados, enviándose información sobre la velocidad, el status y la rotación de la tortuga.
+
+
+
