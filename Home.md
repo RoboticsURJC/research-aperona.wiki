@@ -22,6 +22,8 @@ Voy a registrar mi **progreso** en el ámbito de la investigación a medida que 
 
 - [Octubre 2022](https://github.com/RoboticsURJC/research-aperona/wiki/Octubre-2022)
 
+- [Noviembre 2022](https://github.com/RoboticsURJC/research-aperona/wiki/Noviembre-2022)
+
 
 # Mentor
 
