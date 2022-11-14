@@ -165,7 +165,7 @@ Una vez instalado, iremos a la carpeta **/usr/share/colcon_argcomplete/hook**
 
 ```bash
 cd /usr/share/colcon_argcomplete/hook
-``
+```
 
 Vemos que tenemos un Script **colcon-argcomplete.bash**, este Script lo podemos arrancar automáticamente añadiéndolo en nuestro ./bashrc, no obstante, como ya hice con ros2, crearé un alias para activarlo.
 
@@ -227,6 +227,114 @@ pip3 install setuptools==58.2.0
 ![ejemplo setuptools](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/setuptools.png)
 
 Una vez hecho todo esto, ya seremos capaces de crear nuestros nodos de ROS2 en nuestro nuevo paquete creado
+
+
+## **- 14 Noviembre**
+
+### **-> ROS2: Creación de mi primer nodo usando Python**
+
+Para empezar, deberemos dirigirnos al Path **/ros2_ws/src/my_robot_controller/my_robot_controller**
+
+Una vez allí, crearemos nuestro primer nodo, yo lo creo de la manera:
+
+```bash
+touch my_first_node.py
+chmod +x my_first_node.py
+```
+
+Posteriormente, nos dirigiremos a src y abrimos nuestro IDE de confianza, yo voy a utilizar Visual Studio Code (**NOTA**: Para VS necesitaremos instalar la extensión de ROS)
+
+Una vez en el IDE, programamos nuestro nodo (my_first_node.py en mi caso), posteriormente analizaré el código creado
+
+Cuando hayamos programado nuestro nodo, deberemos instalarlo, para ello nos dirigiremos a **setup.py** y modificamos su **entry_point**
+
+```python3
+entry_points={
+        'console_scripts': [
+            "test_node = my_robot_controller.my_first_node:main"
+        ],
+    },
+```
+
+Tras configurar el entry_point, nos dirigiremos en un terminal a nuestro workspace (ros2_ws en mi caso) y haremos
+
+
+```
+colcon build
+```
+Además, llamaremos al Script de setup con
+
+```bash
+source ~/ros2_ws/install/setup.bash
+```
+
+Finalmente, si queremos ejecutar el nodo, deberemos usar el comando:
+
+```bash
+ros2 run  my_robot_controller test_node
+```
+
+Si queremos editar el nodo, nos bastará a la hora de recontruir el paquete con el comando
+
+```bash
+colcon build --symlink-install
+source ~/ros2_ws/install/setup.bash
+```
+
+De esta forma los cambios en los nodos se tomarán automáticamente.
+
+De esta forma, editamos nuestro nodo para que cada segundo imprima un Hello y lo volvemos a lanzar, así habremos creado nuestro primer **Nodo Talker**
+
+```python3
+#!/usr/bin/env python3
+
+import rclpy  #-- libreria de ROS2
+from rclpy.node import Node #-- Importamos clase Node
+
+
+class MyNode(Node):
+
+    def __init__(self):
+        super().__init__("first_node")
+        self.counter_ = 0
+        self.create_timer(1.0, self.timer_callback)
+
+    def timer_callback(self):
+        self.get_logger().info("Hello " + str(self.counter_))
+        self.counter_ += 1
+        
+
+def main(args=None):
+    rclpy.init(args=args)  #-- Empezamos comunicaciones de ros2
+
+    # nodo
+    node = MyNode()
+    rclpy.spin(node) #-- spin hace que el nodo siga vivo hasta que decidamos matar el proceso
+
+    rclpy.shutdown() #-- cerramos comunicaciones de ros2
+
+
+if __name__ == '__main__':
+    main()
+```
+
+![node talker](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/ros2_run_node_talker.png)
+
+Como se puede ver, si lanzamos rqt_graph, vemos que solo hay un nodo, el que hemos creado.
+
+![rqt_graph_node](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/rqt_graph_first_node_run.png)
+
+Asimismo, si queremos ver más información sobre los nodos, tenemos los comandos
+
+```bash
+ros2 node list
+```
+
+```bash
+ros2 node info
+```
+
+![ros2 node list y info](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/ros2_node_info.png)
 
 
 
