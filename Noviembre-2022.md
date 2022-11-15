@@ -482,10 +482,10 @@ entry_points={
 
 Para acabar, nos iremos al terminal y ejecutaremos los comandos
 
-´´´bash
+```bash
 colcon build --symlink-install 
 source ~/ros2_ws/install/setup.bash
-´´´
+```
 
 Por lo que finalmente, si mostramos turtlesim
 
