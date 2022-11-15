@@ -337,4 +337,78 @@ ros2 node info
 ![ros2 node list y info](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/ros2_node_info.png)
 
 
+## **- 15 Noviembre**
+
+### **-> ROS2: Conceptos sobre Topics**
+
+Continuando con mi formación sobre ROS2, comienzo a aprender los conceptos básicos sobre los **Topics** en este Sistema Operativo
+
+Primero, probamos de nuevo los dos nodos talker y listener, cada uno en un terminal distinto.
+
+```bash
+ros2 run demo_nodes_cpp talker
+```
+
+```bash
+ros2 run demo_nodes_cpp listener
+```
+
+Mostrándonos la siguiente imagen en los terminales donde los ejecutemos:
+
+![topics_talker_listener](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/topics_talker_listener.png)
+
+Asimismo, si vemos su rqt_graph, podremos ver que los dos nodos están conectados por un **Topic** llamado **/chatter**
+
+![topics_chatter_rqt_graph](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/topics_talker_listener_rqt_graph.png)
+
+Esto significa que el nodo Talker va a publicar en el **Topic** Chatter, y a su vez, el nodo Listener se va a suscribir al mismo Topic
+
+Para obtener más información sobre los Topics en consola, tenemos los siguientes comandos:
+
+```bash
+ros2 topic list #-- Muestra los topics activos
+```
+
+```bash
+ros2 topic info #-- Muestra la información de un topic
+```
+
+
+```bash
+ros2 interface show #-- Muestra info más detallada sobre conceptos concretos del topic
+```
+
+![topics_comandos](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/topics_comandos.png)
+
+También, si queremos saber qué datos se están enviando a un Topic desde el terminal, podemos utilizar el comando
+
+```bash
+ros2 topic echo 
+```
+
+![topics_echo](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/topic_echo_chatter.png)
+
+En realidad lo que hace este comando es suscribirse a dicho Topic y mostrar por pantalla los datos que se envian a este.
+
+
+Ahora vamos a probar lo aprendido con el nodo turtlesim
+
+![topics_turtle](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/ros2_topics_turtle.png)
+
+Si vemos su rqt_graph
+
+![topics_turtle_rqt_graph](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/ros2_topics_turtle_rqt_graph.png)
+
+Podemos observar los dos nodos /turtlesim y /teleop_turtle:
+
+- /turtlesim publica en los topics /turtle1/rotate_absolute/_action/status y /turtle1/rotate_absolute/_action/feedback
+- /teleop_turtle está suscrito a los topics /turtle1/rotate_absolute/_action/status y /turtle1/rotate_absolute/_action/feedback
+
+- /teleop_turtle publica en /turtle1/cmd_vel
+- /turtlesim está suscrito a /turtle1/cmd_vel
+
+Los cuadros /turtle1 y /turtle1/rotate_absolute no logro descifrar a qué Topics pertenecen o qué topics son ya que si listo los topics en el terminal, no aparecen
+
+![topics_list_turtle](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/ros_topics_list_turtle.png)
+
 
