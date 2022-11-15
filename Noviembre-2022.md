@@ -411,4 +411,88 @@ Los cuadros /turtle1 y /turtle1/rotate_absolute no logro descifrar a qué Topics
 
 ![topics_list_turtle](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/ros_topics_list_turtle.png)
 
+### **-> ROS2: Primer Publisher con Python**
 
+En este apartado, voy a crear mi primer nodo **Publisher** utilizando el lenguaje de programación **Python**
+
+Antes que nada, nos dirigiremos a nuestro Workspace de ROS2, y dentro de este, a nuestro path **/ros2_ws/src/my_robot_controller/my_robot_controller**
+
+Una vez en el path indicado, creamos nuestro nodo .py, yo lo voy a llamar **draw_cicle.py**, puesto que voy a aprovechar los nodos de turtlesim para que turtlesim dibuje un circulo.
+
+```bash
+touch draw_cicle.py
+chmod +x draw_cicle.py 
+```
+
+Una vez creado, nos vamos a nuestro IDE de confianza y programamos nuestro nodo.
+
+```python3
+#!/usr/bin/env python3
+
+import rclpy
+from rclpy.node import Node
+from geometry_msgs.msg import Twist  #-- tipo de mensaje para el pub
+
+
+class DrawCircleNode(Node):
+
+    def __init__(self):
+        super().__init__("draw_circle")
+        self.get_logger().info("DrawCircleNode has been started 1")
+        self.cmd_vel_pub_ = self.create_publisher(Twist, "/turtle1/cmd_vel", 10)  #-- 10 es el tamaño de cola
+        self.timer = self.create_timer(0.5, self.send_velocity_command)
+        self.get_logger().info("DrawCircleNode has been started")
+
+    def send_velocity_command(self):
+        msg = Twist()
+        msg.linear.x = 2.0 #-- velocidad linear
+        msg.angular.z =  1.0 #-- velocidad angular
+        self.cmd_vel_pub_.publish(msg) #-- publicamos el mensaje
+
+
+def main (args=None):
+
+    rclpy.init(args=args)
+
+    node = DrawCircleNode()
+    rclpy.spin(node)
+
+    rclpy.shutdown()
+
+```
+
+Asimismo, deberemos añadir en nuestro paquete xml las dependencias de otras librerías o imports
+
+```xml
+<depend>rclpy</depend>
+<depend>geometry_msgs</depend>
+<depend>turtlesim</depend>
+```
+
+Finalmente, nos dirigiremos a **setup.py** e introduciremos un nuevo entry point
+
+```python3
+entry_points={
+        'console_scripts': [
+            "test_node = my_robot_controller.my_first_node:main",
+            "draw_circle = my_robot_controller.draw_cicle:main"
+        ],
+    },
+```
+
+Para acabar, nos iremos al terminal y ejecutaremos los comandos
+
+´´´bash
+colcon build --symlink-install 
+source ~/ros2_ws/install/setup.bash
+´´´
+
+Por lo que finalmente, si mostramos turtlesim
+
+![turtlesim_circle](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/turtle_pub_circle.png)
+
+Además, si vemos su rqt_graph
+
+![turtlesim_cicle_rqt_graph](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/turtle_circle_rqt_graph.png)
+
+Vemos que el nodo /draw_cicle está publicando en el topic /turtle1/cmd_vel, del cual está suscrito /turtlesim
