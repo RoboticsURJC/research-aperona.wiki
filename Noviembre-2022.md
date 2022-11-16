@@ -496,3 +496,83 @@ Además, si vemos su rqt_graph
 ![turtlesim_cicle_rqt_graph](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/turtle_circle_rqt_graph.png)
 
 Vemos que el nodo /draw_cicle está publicando en el topic /turtle1/cmd_vel, del cual está suscrito /turtlesim
+
+## **- 16 Noviembre**
+
+### **-> ROS2: Primer Subscriber con Python**
+
+Tras crear nuestro primer Nodo Publisher en Python, ahora vamos a crear nuestro primer Nodo Subscriber
+
+Por lo que nos dirigiremos a nuestro Workspace **~/ros2_ws/src/my_robot_controller/my_robot_controller** y hacemos
+
+```python3
+touch pose_subscriber.py
+chmod +x pose_subscriber.py
+```
+
+Y nos dirigimos a nuestro IDE de confianza para programar nuestro nodo **pose_subscriber.py**
+
+```python3
+#!/usr/bin/env python3
+
+import rclpy
+from rclpy.node import Node
+from turtlesim.msg import Pose
+
+
+
+class PoseSubscriberNode(Node):
+
+    def __init__(self):
+        super().__init__("pose_subscriber")
+        self.pose_subscriber = self.create_subscription(Pose, "/turtle1/pose", self.pose_callback, 10)
+
+    
+    def pose_callback(self, msg: Pose):
+        self.get_logger().info(str(msg))
+
+def main(args=None):
+    rclpy.init(args=args)
+
+    node = PoseSubscriberNode()
+    rclpy.spin(node)
+
+    rclpy.shutdown()
+```
+
+Asimismo, añadimos el nuevo nodo en **setup.py**
+
+```python3
+entry_points={
+        'console_scripts': [
+            "test_node = my_robot_controller.my_first_node:main",
+            "draw_circle = my_robot_controller.draw_cicle:main",
+            "pose_subscriber = my_robot_controller.pose_subscriber:main"
+        ],
+    },
+```
+
+Ahora nos dirigimos al terminal y, en la carpeta de nuestro workspace, introducimos:
+
+```bash
+colcon build --symlink-install 
+source ~/ros2_ws/install/setup.bash
+```
+
+Posteriormente, llamaremos a nuestro nodo con 
+
+```bash
+ros2 run my_robot_controller pose_subscriber
+```
+
+Ahora, si llamamos a turtlesim_node, obtendremos
+
+![subscriber_turtlesim](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/subscriber_printing.png)
+
+Notando que nuestro nodo va pintando la información que recibe del topic al cual está suscrito
+
+Y si vemos su rqt_graph
+
+![subscriber_turtlesim_rqt_graph](https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Noviembre%202022/ros2_pose_subs_rqt_graph.png)
+
+Podemos entender que el nodo /turtlesim está publicando su información de posición en el topic /turtle1/pose, del cual, está suscrito nuestro nodo /pose_subscriber
