@@ -1,1 +1,25 @@
-**Semana 3
+## **- 20 Octubre**
+
+### -> Aprendiendo JavaScript & Angular
+
+Comienzo a aprender el lenguaje **JavaScript** y el pertinente framework **AngularJS** mediante los siguientes recursos:
+
+ - **JavaScript**:
+
+     Libros:
+
+      - Eloquent JavaScript
+      - Javascript inspirate
+
+     Paginas web:
+
+      - https://developer.mozilla.org/es/docs/Web/JavaScript/Guide
+      - https://www.theodinproject.com/paths/full-stack-javascript
+
+ - **Angular**:
+
+      - https://angular.io/tutorial
+
+
+   
+
