@@ -24,5 +24,16 @@ Comienzo a aprender el lenguaje **JavaScript** y el pertinente framework **Angul
       - https://angular.io/tutorial
 
 
+Aprendo los fundamentos del lenguaje JavaScript en torno a:
+
+ - Control flow & errores
+ - funciones
+ - bucles 
+ - operadores 
+
+
+
+
+
    
 
