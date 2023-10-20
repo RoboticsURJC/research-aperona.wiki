@@ -2,6 +2,8 @@
 
 ### -> Aprendiendo JavaScript & Angular
 
+!(Imagen js)[https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Octubre%202023/js.png]
+!(Imagen angular)[https://github.com/RoboticsURJC/research-aperona/blob/main/wiki/imagenes/Octubre%202023/angularjs.jpg]
 Comienzo a aprender el lenguaje **JavaScript** y el pertinente framework **AngularJS** mediante los siguientes recursos:
 
  - **JavaScript**:
