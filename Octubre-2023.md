@@ -30,6 +30,7 @@ Aprendo los fundamentos del lenguaje JavaScript en torno a:
  - funciones
  - bucles 
  - operadores 
+ - arrays -> Métodos avanzados de arrays
 
 
 
