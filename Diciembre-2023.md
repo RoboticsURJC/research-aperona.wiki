@@ -62,3 +62,36 @@ Ahora, crearemos una plantilla puramente estática en HTML, introduciendo el sig
 
 Asimismo, para utilizar plantillas más dinámicas y elaboradas, logrando una mayor profundidad en la app, deberemos utilizar Angular
 
+
+**- Aprendiendo Angular: Partes de la app**
+
+Una vez abrimos nuestra aplicación con el framework de Angular, veremos los siguientes ficheros en src:
+
+- **app.component.css**: Hoja de estilos del componente (Recordemos que en Angular se trabaja con componentes)
+- **app.component.html**: Elemento html del componente
+- **app.component.spec.ts**: Para realizar pruebas en Angular
+- **app.component.ts**: Donde vamos a agregar el código TypeScript del componente
+- **app.module.ts**
+
+Asimismo, como podemos observar, un componente en Angular está formado por archivo css, archivo html y código JavaScript de tipo TypeScript
+
+Vamos a observar el código index.html que nos viene por defecto:
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MiPrimeraApp</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>
+```
+
+Lo más característico aquí es la llamada al componente app mediante: **<app-root>**, el cuál llamará al código html de **app.component.html**
+
