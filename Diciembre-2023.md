@@ -95,3 +95,24 @@ Vamos a observar el código index.html que nos viene por defecto:
 
 Lo más característico aquí es la llamada al componente app mediante: **<app-root>**, el cuál llamará al código html de **app.component.html**
 
+Además, este componente estará creado en el fichero **app.component.ts**
+
+```ts
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  imports: [CommonModule, RouterOutlet],
+  templateUrl: './app.component.html',
+  styleUrl: './app.component.css'
+})
+```
+
+Siendo **selector** la etiqueta con la que vamos a "invocarlo" en nuestro fichero html y las urls a los ficheros a los que se tendrá que dirigir Angular para mostrar el código html y los estilos del componente.
+
+Finalmente para concluir esta primera parte de introducción a Angular, si queremos añadir la carpeta node_modules, tendremos que hacer:
+
+```bash
+npm install
+```
